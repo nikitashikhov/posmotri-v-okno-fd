@@ -13,7 +13,7 @@ html {
   block-size: 100%;
   margin: auto;
   color: #fff;
-  font-family: 'Fira Sans Condensed', sans-serif;
+  font-family: "Fira Sans Condensed", sans-serif;
   font-size: 18px;
   background-color: #1b1919;
   display: flex;
@@ -50,16 +50,16 @@ ol {
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #D9D9D9;
+  background-color: #d9d9d9;
 }
 
-/* Шаг 1. Лейаут */ 
+/* Шаг 1. Лейаут */
 
 .content {
   display: flex;
   align-items: flex-end;
   gap: 30px;
-  widhth: 1140px;
+  width: 1140px;
 }
 
 .search-form {
@@ -83,7 +83,7 @@ ol {
   gap: 26px;
 }
 
-/* Шаг 2. Уточнение размеров */ 
+/* Шаг 2. Уточнение размеров */
 
 .result__video-container {
   position: relative;
@@ -212,7 +212,7 @@ ol {
   color: #fff;
   background-color: transparent;
   appearance: none;
-  width: 225px;
+  min-width: 225px;
   padding: 2px 0;
   font-size: 18px;
   font-weight: 400;
@@ -242,7 +242,7 @@ ol {
 }
 
 .search-form__pseudo-checkbox::after {
-  content: '';
+  content: "";
   display: block;
   background-color: #fff;
   width: 100%;
