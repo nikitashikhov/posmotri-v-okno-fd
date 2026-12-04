@@ -183,11 +183,12 @@ ol {
   display: -webkit-box;
   -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
-  overflow: hidden;
   line-clamp: 4;
   font-size: 18px;
   line-height: 16.2px;
-  overflow-wrap: anywhere; 
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
 }
 
 /* Шаг 4. Стилизуем формы и их состояния */
@@ -278,7 +279,8 @@ ol {
   text-decoration: underline;
 }
 
-.search-form__label:has(.search-form__checkbox):active .search-form__label-text {
+.search-form__label:has(.search-form__checkbox):active
+  .search-form__label-text {
   text-decoration: none;
 }
 
